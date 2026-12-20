@@ -12,12 +12,12 @@
 
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4">
         <div class="container">
-            <a class="navbar-brand fw-bold" href="{{ route('properties.index') }}">
+            <a class="navbar-brand fw-bold" href="{{ route('admin.properties.index') }}">
                 SmartProp AI
             </a>
             <div class="navbar-nav ms-auto">
                 {{-- <a class="nav-link active" href="{{ route('properties.index') }}">Properties</a>
-                <a class="nav-link" href="{{ route('properties.create') }}">+ Add Property</a> --}}
+                <a class="nav-link" href="{{ route('admin.properties.create') }}">+ Add Property</a> --}}
 
                 <li class="nav-item">
                     <a class="nav-link {{ request()->routeIs('admin.properties.*') ? 'active' : '' }}" href="{{ route('admin.properties.index') }}">Properties</a>

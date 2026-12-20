@@ -3,7 +3,7 @@
 @section('content')
 <div class="d-flex justify-content-between align-items-center mb-3">
     <h3 class="mb-0">Property Inventory</h3>
-    <a href="{{ route('properties.create') }}" class="btn btn-primary">+ Add New Property</a>
+    <a href="{{ route('admin.properties.create') }}" class="btn btn-primary">+ Add New Property</a>
 </div>
 
 <div class="card shadow-sm">
@@ -40,7 +40,7 @@
                                 </span>
                             </td>
                             <td class="text-end">
-                                <form action="{{ route('properties.destroy', $property) }}" method="POST" class="d-inline"
+                                <form action="{{ route('admin.properties.destroy', $property) }}" method="POST" class="d-inline"
                                       onsubmit="return confirm('Delete this property?');">
                                     @csrf
                                     @method('DELETE')

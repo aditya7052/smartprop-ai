@@ -8,7 +8,7 @@
                 <h4 class="mb-0">Add New Property</h4>
             </div>
             <div class="card-body">
-                <form action="{{ route('properties.store') }}" method="POST">
+                <form action="{{ route('admin.properties.store') }}" method="POST">
                     @csrf
 
                     <div class="mb-3">
@@ -64,7 +64,7 @@
                     </div>
 
                     <div class="d-flex justify-content-end gap-2">
-                        <a href="{{ route('properties.index') }}" class="btn btn-secondary">Cancel</a>
+                        <a href="{{ route('admin.properties.index') }}" class="btn btn-secondary">Cancel</a>
                         <button type="submit" class="btn btn-primary">Save Property</button>
                     </div>
                 </form>
